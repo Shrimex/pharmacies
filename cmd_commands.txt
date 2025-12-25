@@ -1,0 +1,7 @@
+E:
+cd "E:\python projects\geo_proj\pythonProject1"
+.\.venv\Scripts\activate
+uvicorn backend.main:app --reload
+
+**********************
+http://127.0.0.1:8000/
